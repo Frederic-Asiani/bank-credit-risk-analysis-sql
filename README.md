@@ -4,7 +4,7 @@
 
 **Comment quantifier les encours à risque et tester la sensibilité des pertes attendues à une hypothèse de défaut ?**
 
-[Portfolio Studio 2027](https://frederic-asiani.github.io/index.html) · [Laboratoire SQL interactif](https://frederic-asiani.github.io/projets/02-risque-credit/) · [Code SQL](analyses.sql) · [Résultats](resultats_valides.json)
+[Portfolio Studio 2027](https://frederic-asiani.github.io/index.html) · [Laboratoire SQL interactif](https://frederic-asiani.github.io/projets/02-risque-credit/) · [Code SQL](analyses.sql) · [Résultats](resultats_valides.json) · [Profil GitHub](https://github.com/Frederic-Asiani) · [Travaux sélectionnés](https://frederic-asiani.github.io/index.html#selection)
 
 > Étude de démonstration : toutes les données et tous les résultats ci-dessous sont synthétiques, sans affiliation à une institution réelle.
 
