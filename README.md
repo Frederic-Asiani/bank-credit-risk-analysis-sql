@@ -75,3 +75,9 @@ Ou ouvrir `banque_demo.sqlite` dans DB Browser for SQLite, DBeaver ou Python sql
 
 ---
 **Freddy Asiani** · Finance & politiques publiques · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/) · [Portfolio](https://frederic-asiani.github.io/index.html)
+
+## Contrôle qualité & périmètre / Quality review
+
+Les soldes ne sont pas rapprochables en supposant les remboursements disponibles exhaustifs et uniquement de principal ; documenter la date d’arrêté et le périmètre des paiements. Cette simulation n’est pas un modèle validé de risque de crédit.
+
+[Contrôles réalisés, limites et améliorations](https://frederic-asiani.github.io/projets/02-risque-credit/#qualite).
